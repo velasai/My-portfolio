@@ -2,7 +2,7 @@
 
 # Velmurugan A
 
-### Data Analyst in the making. Python, SQL and Power BI.
+### Data Analyst in the making. Python, SQL, Power BI and Web Development.
 
 B.Tech AI & Data Science, RVS Institute of Technology, Coimbatore
 
@@ -15,6 +15,28 @@ B.Tech AI & Data Science, RVS Institute of Technology, Coimbatore
 ## About this repo
 
 This is the source code of my personal portfolio website. It is a single-page site built from scratch with plain HTML, CSS and JavaScript. It shows who I am, what I can do, and the data projects I have built.
+
+## Skills
+
+| Area | Skills |
+|---|---|
+| Data Analysis | Python (Pandas, Matplotlib), SQL (SQLite) |
+| Visualization | Power BI |
+| Web Development | HTML5, CSS3, JavaScript, jQuery |
+| Tools | Git, GitHub, VS Code, DB Browser for SQLite |
+| Creative | Photography, Poster Design |
+
+### Proficiency (as shown on my portfolio)
+
+| Skill | Level |
+|---|---|
+| Python | 70% |
+| SQL | 65% |
+| Power BI | 65% |
+| HTML | 65% |
+| CSS | 55% |
+| JavaScript | 50% |
+| Photography | 80% |
 
 ## What's on the site
 
