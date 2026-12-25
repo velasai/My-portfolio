@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Velmurugan A | Data Analyst Portfolio</title>
+    <title>Velmurugan A | Data Analyst &amp; Developer</title>
     <meta name="description" content="Portfolio of Velmurugan A: data analysis projects with Python, SQL and Power BI.">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
@@ -25,26 +25,76 @@
         <div class="max-width">
             <div class="logo"><a href="#">Portfo<span>lio.</span></a></div>
             <ul class="menu">
-                <li><a href="#home" class="menu-btn">Home</a></li>
-                <li><a href="#about" class="menu-btn">About</a></li>
-                <li><a href="#skills" class="menu-btn">Skills</a></li>
-                <li><a href="#projects" class="menu-btn">Projects</a></li>
-                <li><a href="#contact" class="menu-btn">Contact</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="menu-btn">
+            <button class="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">
                 <i class="fas fa-bars"></i>
-            </div>
+            </button>
         </div>
     </nav>
 
     <!-- home section start -->
     <section class="home" id="home">
         <div class="max-width">
-            <div class="home-content">
-                <div class="text-1">Hello, It's</div>
-                <div class="text-2">Velmurugan A</div>
-                <div class="text-3">And I'm a <span class="typing"></span></div>
-                <a href="https://github.com/velasai">Click me</a>
+            <div class="hero-layout">
+                <div class="home-content">
+                    <p class="hero-kicker"><span></span> DATA · DESIGN · DEVELOPMENT</p>
+                    <div class="text-1">Hello, I’m</div>
+                    <h1 class="text-2">Velmurugan <span>A</span></h1>
+                    <div class="text-3">I turn ideas into <span class="typing"></span></div>
+                    <p class="hero-description">Curious by nature. Driven by data. Building thoughtful digital experiences one idea at a time.</p>
+                    <div class="hero-actions">
+                        <a class="hero-primary" href="#projects">Explore my work <i class="fas fa-arrow-right"></i></a>
+                        <a class="hero-secondary" href="#contact">Let’s talk</a>
+                    </div>
+                    <div class="hero-note"><i class="fas fa-map-marker-alt"></i> Coimbatore, India <span>·</span> Open to opportunities</div>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="art-orbit orbit-one"></div>
+                    <div class="art-orbit orbit-two"></div>
+                    <div class="tool-scene">
+                        <div class="dashboard-card">
+                            <div class="dashboard-heading">
+                                <span class="dashboard-dots"><i></i><i></i><i></i></span>
+                                <span>INSIGHTS / OVERVIEW</span>
+                                <i class="fas fa-ellipsis-h"></i>
+                            </div>
+                            <div class="dashboard-metric">
+                                <div><span>Data, made useful.</span><strong>Ideas into impact</strong></div>
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <svg class="dashboard-chart" viewBox="0 0 360 150" role="presentation">
+                                <defs>
+                                    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#8bd3f0" stop-opacity=".3"/>
+                                        <stop offset="100%" stop-color="#8bd3f0" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M18 126H346M18 88H346M18 50H346M18 12H346" stroke="#d8efff" stroke-opacity=".11" stroke-dasharray="3 6"/>
+                                <path d="M20 113 78 90 128 100 180 60 232 72 286 28 340 42V136H20Z" fill="url(#chartFill)"/>
+                                <path d="M20 113 78 90 128 100 180 60 232 72 286 28 340 42" fill="none" stroke="#8bd3f0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="286" cy="28" r="5" fill="#e8f7ff" stroke="#67bce8" stroke-width="3"/>
+                            </svg>
+                            <div class="dashboard-footer"><span><i></i> TOOLKIT</span><b>10 TOOLS</b></div>
+                        </div>
+                        <div class="tool-orbit">
+                            <span class="tool-chip orbit-python"><i class="fab fa-python"></i> Python</span>
+                            <span class="tool-chip orbit-sql"><i class="fas fa-database"></i> SQL</span>
+                            <span class="tool-chip orbit-pandas"><b>Pd</b> Pandas</span>
+                            <span class="tool-chip orbit-powerbi"><i class="fas fa-chart-bar"></i> Power BI</span>
+                            <span class="tool-chip orbit-html"><i class="fab fa-html5"></i> HTML</span>
+                            <span class="tool-chip orbit-css"><i class="fab fa-css3-alt"></i> CSS</span>
+                            <span class="tool-chip orbit-js"><i class="fab fa-js-square"></i> JavaScript</span>
+                            <span class="tool-chip orbit-git"><i class="fab fa-git-alt"></i> Git</span>
+                            <span class="tool-chip orbit-github"><i class="fab fa-github"></i> GitHub</span>
+                            <span class="tool-chip orbit-api"><i class="fas fa-code"></i> REST API</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -55,7 +105,11 @@
             <h2 class="title">About me</h2>
             <div class="about-content">
                 <div class="column left">
-                    <img src="images/vel.png" alt="vel">
+                    <div class="about-art">
+                        <img class="profile-photo" src="images/vel.png" alt="Velmurugan A, AI and Data Science student">
+                        <span class="portrait-status"><span></span> AVAILABLE FOR OPPORTUNITIES</span>
+                        <span class="about-art-caption">VELMURUGAN A <b>— DATA &amp; DEVELOPMENT</b></span>
+                    </div>
                 </div>
                 <div class="column right">
                     <div class="text">I’m Velmurugan A,</div>
@@ -65,7 +119,7 @@
                         <li><i class="fas fa-database"></i> Data analysis with Python, SQL and Power BI</li>
                         <li><i class="fas fa-chart-line"></i> Web development, design, and continuous learning</li>
                     </ul>
-                    <a href="#">Download CV</a>
+                    <a href="#contact">Let’s connect <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>

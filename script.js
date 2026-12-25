@@ -95,6 +95,12 @@ $(document).ready(function(){
                 item.classList.remove('active');
             });
             this.classList.add('active');
+            $('.navbar .menu').removeClass('active');
+            const menuButton = document.querySelector('.navbar .menu-btn');
+            if (menuButton) {
+                menuButton.setAttribute('aria-expanded', 'false');
+                menuButton.setAttribute('aria-label', 'Open navigation menu');
+            }
             $('html').css("scrollBehavior", "smooth");
         });
     });
@@ -103,20 +109,15 @@ $(document).ready(function(){
     setActiveLink();
 
     // toggle menu/navbar script
-    $('.menu-btn').click(function(){
-        $('.navbar .menu').toggleClass("active");
-        $('.menu-btn i').toggleClass("active");
+    $('.navbar .menu-btn').click(function(){
+        const isOpen = $('.navbar .menu').toggleClass("active").hasClass("active");
+        this.setAttribute('aria-expanded', String(isOpen));
+        this.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+        $('.navbar .menu-btn i').toggleClass("active", isOpen);
     });
 
     // typing text animation script
     var typed = new Typed(".typing", {
-        strings: ["Data Analyst", "Developer", "Poster Creator", "Photographer"],
-        typeSpeed: 100,
-        backSpeed: 60,
-        loop: true
-    });
-
-    var typed = new Typed(".typing-2", {
         strings: ["Data Analyst", "Developer", "Poster Creator", "Photographer"],
         typeSpeed: 100,
         backSpeed: 60,
